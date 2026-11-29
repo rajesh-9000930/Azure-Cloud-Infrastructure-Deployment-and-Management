@@ -1,0 +1,2 @@
+# Azure-Cloud-Infrastructure-Deployment-and-Management
+Provisioned Azure cloud infrastructure using Terraform, including Virtual Machines, Virtual Networks, subnets, and Resource Groups.    Configured Network Security Groups (NSGs), SSH access restrictions, and Azure Storage for secure resource management.    Deployed an Ubuntu Linux virtual machine and configured an Nginx web server using cloud-init.
