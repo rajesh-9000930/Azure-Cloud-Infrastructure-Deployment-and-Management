@@ -1,0 +1,26 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+terraform.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets and keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+id_ed25519.pub
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

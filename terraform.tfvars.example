@@ -1,0 +1,6 @@
+location             = "centralindia"
+project_name         = "azureinfra"
+admin_username       = "azureuser"
+admin_ssh_public_key = "ssh-ed25519 REPLACE_WITH_YOUR_PUBLIC_KEY"
+allowed_ssh_cidr      = "203.0.113.10/32"
+vm_size              = "Standard_B1s"
